@@ -1,0 +1,13 @@
+{
+  "id": "clothing-modern",
+  "name": "Modern storefront",
+  "category": "clothing",
+  "tier": ["starter", "growth", "premium"],
+  "version": "1.0.0",
+  "entry": "src/main.tsx",
+  "dataContract": "WebsiteData",
+  "productFields": ["name", "category", "price", "description", "images", "sizes", "colors", "tag", "featured"],
+  "modules": ["announcement", "heroSlider", "about", "categories", "products", "trustPoints", "lookbook", "testimonials", "locations", "contact", "footer"],
+  "formFields": ["businessName", "logo", "brandColours", "heroSlides", "about", "categories", "productsBulkUpload", "trustPoints", "lookbook", "testimonials", "locations", "instagram", "whatsapp", "contact", "footer", "newsletter"],
+  "description": "Clean, editorial ecommerce storefront with a product-led layout."
+}
